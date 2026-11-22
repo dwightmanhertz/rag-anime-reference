@@ -1,0 +1,34 @@
+# Web framework
+Flask==3.0.0
+gunicorn==21.2.0
+
+# Vector database
+chromadb>=1.5.9
+
+# Observability - Arize Phoenix for traces
+arize-phoenix==22.0.1
+
+# OpenTelemetry SDK and instrumentation (updated for arize-phoenix 22.0.1 compatibility)
+opentelemetry-sdk>=1.45.0
+opentelemetry-api>=1.45.0
+opentelemetry-exporter-otlp>=1.45.2
+opentelemetry-exporter-otlp-proto-http>=1.45.0
+opentelemetry-instrumentation-flask>=0.45b0
+
+# Embedding model for RAG
+sentence-transformers==6.3.0
+huggingface_hub==1.33.0
+
+# Caching
+redis==5.0.1
+
+beautifulsoup4==4.15.0
+markdown==3.11.4
+bleach==6.4.0
+
+rapidfuzz==3.14.6
+pyahocorasick==2.3.1
+
+# SQLite storage layer (CSV -> SQLite -> ChromaDB pipeline)
+# NOTE: sqlite3 and uuid are Python standard-library modules;
+# no additional package is required for the SQLite database.

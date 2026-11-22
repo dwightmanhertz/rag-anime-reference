@@ -1,0 +1,28 @@
+
+# Grafana Tempo configuration
+
+server:
+  http_listen_port: 9095
+  grpc_listen_port: 9096
+
+# Receive OpenTelemetry traces
+distributor:
+  receivers:
+    otlp:
+      protocols:
+        grpc:
+          endpoint: 0.0.0.0:4317
+        http:
+          endpoint: 0.0.0.0:4318
+
+# Local trace storage
+storage:
+  trace:
+    backend: local
+    wal:
+      path: /var/tempo/wal
+    local:
+      path: /var/tempo/blocks
+
+usage_report:
+  reporting_enabled: false

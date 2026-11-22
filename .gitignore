@@ -1,0 +1,108 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$pyo$
+
+# Virtual environments
+.venv/
+env/
+ENV/
+env.bak/
+*.egg-info/
+.eggs/
+
+# IDE settings
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# OS-specific files
+.DS_Store
+.DS-Store
+Thumbs.db
+.AppleDouble
+
+# Environment variables (if any)
+.env
+.env.local
+.env.*.local
+
+# Docker-related files (keep these in version control for deployment)
+# .dockerignore - this should be committed
+
+# Python-specific
+*.pyc
+.Python
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# Flask specific
+instance/
+.webassets-cache/
+
+# OpenTelemetry / Observability
+*.jaeger
+*.otlp
+tempo-data/
+
+# ChromaDB data (vectors are large and should not be committed)
+chroma/
+
+# SQLite database (generated from CSV data; recreated on demand)
+data/anime_data.db
+*.db
+*.sqlite
+*.sqlite3
+
+# Redis dump file
+dump.rdb
+dump.db
+
+# Logs
+*.log
+logs/
+
+# Temporary files
+temp/
+tmp/
+*.tmp
+
+# Test coverage reports
+.tox/
+.nox/
+
+# Distribution / packaging
+build/
+dist/
+*.egg-info/
+
+# MyPy
+.mypy_cache/
+.dmypy.json
+.dmypy.json
+
+# Pyre type checker
+.pyre/
+
+# Ruff cache
+.ruff_cache/
+
+# Database migrations (if using Alembic)
+versions/
+
+# Docker compose files are typically committed for deployment
+# .env files in docker-compose should be excluded
+
+# Grafana Tempo specific
+tempo-config/tempo.yml.backup
+
+# Backup files
+*.bak
+*.backup
+*~.py
